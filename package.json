@@ -1,0 +1,20 @@
+{
+  "name": "gh-follow-sync",
+  "version": "1.0.0",
+  "description": "GitHub Follow Sync Script",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dry-run": "node src/index.js --dry-run",
+    "execute": "node src/index.js --execute"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.8",
+    "chalk": "^5.6.2",
+    "dotenv": "^16.4.5"
+  }
+}
